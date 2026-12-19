@@ -9,7 +9,7 @@ const area = document.getElementById("area-jogo");
 
     bolha.addEventListener("click", function () {
     bolha.classList.add("estourou");
-    const som = new Audio("pop.mp3");
+    const som = new Audio("POP.mp3");
     som.play();
     setTimeout(function(){
     bolha.remove();
