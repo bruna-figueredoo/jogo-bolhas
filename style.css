@@ -1,0 +1,24 @@
+body{margin: 0; 
+overflow: hidden ;
+}
+#area-jogo {
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(to bottom
+    , skyblue, deepskyblue);
+    }
+    .bolha{
+        position: absolute;
+        width: 100px;
+        height: 100px;
+        border-radius: 50%; 
+        background: rgba(255, 255, 255, 0.4);
+        border: 3px solid white;
+        cursor: pointer;
+        transition: transform 0.15s, opacity 0.15s;
+        }
+
+        .estourou{
+            transform: scale(1.5);  
+        }
+  
